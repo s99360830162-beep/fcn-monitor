@@ -79,7 +79,7 @@
                     <div>
                         <h1 class="text-lg sm:text-xl font-black tracking-tight text-slate-900 flex items-center gap-2">
                             FCN 監控台
-                            <span id="header-active-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">13 筆運行中</span>
+                            <span id="header-active-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">11 筆運行中</span>
                             <span id="market-status-badge" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">連線報價中...</span>
                         </h1>
                         <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-500 mt-0.5">
@@ -109,7 +109,7 @@
                     <button onclick="openLiveQuotesModal()" id="btn-open-live-quotes" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5 whitespace-nowrap" title="放大檢視所有開單連結個股的即時報價">
                         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                         <span>⚡ 即時股價</span>
-                        <span id="live-quotes-btn-count" class="px-1.5 py-0.5 rounded-md bg-white/15 text-[10px] font-mono leading-none">17</span>
+                        <span id="live-quotes-btn-count" class="px-1.5 py-0.5 rounded-md bg-white/15 text-[10px] font-mono leading-none">16</span>
                     </button>
                     <button onclick="manualRefreshQuotes()" id="btn-manual-refresh" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1 whitespace-nowrap">
                         <span>🔄 更新股價</span>
@@ -304,7 +304,7 @@
                     <h3 class="text-lg sm:text-xl font-black text-slate-900 flex items-center gap-1.5">
                         <span>⚡ 開單個股即時報價</span>
                     </h3>
-                    <span id="live-modal-count-badge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 border border-slate-200">17 檔開單標的</span>
+                    <span id="live-modal-count-badge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 border border-slate-200">16 檔開單標的</span>
                     <span id="live-modal-market-badge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 border border-slate-200">連線報價中...</span>
                     <span id="live-modal-countdown" class="text-xs font-mono font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">(下次: 01:00)</span>
                     <span id="live-modal-sync-time" class="text-xs text-slate-400 font-medium"></span>
@@ -431,7 +431,7 @@
                 <div class="p-4 rounded-xl bg-indigo-50/80 border border-indigo-200 space-y-2">
                     <p class="font-extrabold text-indigo-950 text-sm">✨ 為什麼綁定 Google 試算表後就不用重傳網址？</p>
                     <ol class="list-decimal list-inside text-indigo-900 space-y-1 leading-relaxed">
-                        <li>點下方 <strong>「📋 步驟 1：一鍵複製目前 13 筆單據表格」</strong>，打開任一張空白 Google 試算表直接按 <code>Ctrl+V</code> 貼上。</li>
+                        <li>點下方 <strong>「📋 步驟 1：一鍵複製目前 11 筆單據表格」</strong>，打開任一張空白 Google 試算表直接按 <code>Ctrl+V</code> 貼上。</li>
                         <li>在 Google 試算表點選左上角 <strong>「檔案 ➔ 分享 ➔ 發布到網路」</strong>，格式選 <strong>「逗號分隔值 (.csv)」</strong>，複製產生的網址。</li>
                         <li>把該網址貼在下方（或直接發給我幫您寫死在程式碼預設值裡），以後您只要在試算表改資料，所有人打開同一個網頁就會<strong>自動抓取最新單據</strong>！</li>
                     </ol>
@@ -439,11 +439,11 @@
 
                 <div class="p-4 rounded-xl bg-emerald-50/80 border border-emerald-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
-                        <p class="font-extrabold text-emerald-950 text-sm">步驟 1：匯出目前 13 筆單據至 Google 試算表</p>
+                        <p class="font-extrabold text-emerald-950 text-sm">步驟 1：匯出目前 11 筆單據至 Google 試算表</p>
                         <p class="text-emerald-800 mt-0.5">點擊按鈕後，直接在 Google 試算表 <code>A1</code> 儲存格貼上即可自動分欄！</p>
                     </div>
                     <button onclick="copyContractsAsTsvForSheet()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold whitespace-nowrap shadow-xs transition">
-                        📋 複製 13 筆單據表格
+                        📋 複製 11 筆單據表格
                     </button>
                 </div>
 
@@ -682,7 +682,7 @@ ARM 158.00</textarea>
             }
         };
 
-        // 國泰3筆 + 富邦3筆 + 兆豐5筆 + 渣打2筆 (共13筆) 條件單完整預設資料
+        // 國泰3筆 + 富邦3筆 + 兆豐3筆 + 渣打2筆 (共11筆) 條件單完整預設資料
         const defaultContractsData = [
             // ================= 國泰 3 筆 =================
             {
@@ -791,24 +791,7 @@ ARM 158.00</textarea>
                     { ticker: "SNDK", name: "SanDisk (1拆8)", price: 75.76,  diff: -11.95, diffPct: -13.62, s0: 217.50, koPct: 1.00, strikePct: 0.75, kiPct: 0.60 }
                 ]
             },
-            // ================= 兆豐 5 筆 =================
-            {
-                id: "XE260702 FCNplus2229",
-                broker: "兆豐",
-                issuer: "JPM",
-                notional: 30000,
-                tradeDate: "2026/07/06",
-                expiryDate: "2026/12/11",
-                couponRate: 0.1805,
-                totalPeriods: 5,
-                hasKi: true,
-                isClosed: false,
-                stocks: [
-                    { ticker: "AMAT", name: "應用材料", price: 315.35, diff: -31.52, diffPct: -9.09, s0: 242.50, koPct: 0.98, strikePct: 0.65, kiPct: 0.60 },
-                    { ticker: "GOOG", name: "Google",   price: 274.79, diff: -4.74,  diffPct: -1.70, s0: 312.00, koPct: 0.98, strikePct: 0.65, kiPct: 0.60 },
-                    { ticker: "TSM",  name: "台積電",   price: 341.89, diff: -21.71, diffPct: -5.97, s0: 365.00, koPct: 0.98, strikePct: 0.65, kiPct: 0.60 }
-                ]
-            },
+            // ================= 兆豐 3 筆 =================
             {
                 id: "XB261004 FCN2414",
                 broker: "兆豐",
@@ -841,23 +824,6 @@ ARM 158.00</textarea>
                     { ticker: "ARM",  name: "Arm",    price: 157.72, diff: -18.95, diffPct: -10.73, s0: 285.00, koPct: 1.00, strikePct: 0.75, kiPct: 0.70 },
                     { ticker: "ORCL", name: "甲骨文", price: 108.60, diff: -5.08,  diffPct: -4.47,  s0: 165.00, koPct: 1.00, strikePct: 0.75, kiPct: 0.70 },
                     { ticker: "INTC", name: "英特爾", price: 53.82,  diff: -5.84,  diffPct: -9.79,  s0: 98.50,  koPct: 1.00, strikePct: 0.75, kiPct: 0.70 }
-                ]
-            },
-            {
-                id: "XR251204 FCNplus1586",
-                broker: "兆豐",
-                issuer: "Nomura",
-                notional: 30000,
-                tradeDate: "2025/12/05",
-                expiryDate: "2026/12/10",
-                couponRate: 0.1200,
-                totalPeriods: 12,
-                hasKi: true,
-                isClosed: false,
-                stocks: [
-                    { ticker: "NVDA", name: "輝達",   price: 151.55, diff: -13.50, diffPct: -8.18, s0: 145.00, koPct: 1.00, strikePct: 0.68, kiPct: 0.58 },
-                    { ticker: "TSLA", name: "特斯拉", price: 376.77, diff: -8.69,  diffPct: -2.25, s0: 365.00, koPct: 1.00, strikePct: 0.68, kiPct: 0.58 },
-                    { ticker: "TSM",  name: "台積電", price: 341.89, diff: -21.71, diffPct: -5.97, s0: 205.00, koPct: 1.00, strikePct: 0.68, kiPct: 0.58 }
                 ]
             },
             {
@@ -914,12 +880,12 @@ ARM 158.00</textarea>
             }
         ];
 
-        const STORAGE_KEY = 'fcn_dashboard_saved_contracts_v29_realtime';
+        const STORAGE_KEY = 'fcn_dashboard_saved_contracts_v30_realtime';
         const LIVE_QUOTES_CACHE_KEY = 'fcn_dashboard_live_quotes_cache_v1';
         const QUOTE_SETTINGS_KEY = 'fcn_dashboard_quote_settings_v1';
         const SHEET_URL_STORAGE_KEY = 'fcn_dashboard_google_sheet_csv_url';
         const DEFAULT_GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSNVyrVgxRWQr6k6JsWuYS2rFPM5PQF7205xEt9VKeFzRBexHkgrLQ29ZweBEK6hZbOKAwsd1CnE_nr/pub?output=csv';
-        const CODE_DATA_VERSION = 29;
+        const CODE_DATA_VERSION = 30;
 
         let contracts = [];
         let currentTab = 'matrix'; // 'matrix' 或 合約 index 數字
@@ -1486,7 +1452,7 @@ ARM 158.00</textarea>
             ta.select();
             document.execCommand('copy');
             document.body.removeChild(ta);
-            showToast('📋 已複製 13 筆單據表格！請打開 Google 試算表在 A1 直接按 Ctrl+V 貼上');
+            showToast(`📋 已複製 ${contracts.length} 筆單據表格！請打開 Google 試算表在 A1 直接按 Ctrl+V 貼上`);
         }
 
         function parseGoogleSheetCsvToContracts(csvText) {
@@ -1591,12 +1557,12 @@ ARM 158.00</textarea>
                 clearTimeout(timer);
                 if (!res.ok) throw new Error('HTTP ' + res.status);
                 const csvText = await res.text();
-                const list = parseGoogleSheetCsvToContracts(csvText);
+                const list = filterExpiredContracts(parseGoogleSheetCsvToContracts(csvText));
                 if (list && list.length > 0) {
                     contracts = syncRealMarketQuotesToContracts(list, false);
                     if (!shareViewState.readOnly) saveContracts();
                     renderAll();
-                    if (isManual) showToast(`☁️ 成功從 Google 試算表同步 ${list.length} 筆條件單！`);
+                    if (isManual) showToast(`☁️ 成功從 Google 試算表同步 ${list.length} 筆有效條件單！`);
                     await fetchLatestMarketQuotes(false);
                     return true;
                 }
@@ -2229,7 +2195,7 @@ ARM 158.00</textarea>
                 if (hash.startsWith('#fcn=')) {
                     const encoded = hash.slice(5);
                     const jsonStr = decodeURIComponent(escape(atob(decodeURIComponent(encoded))));
-                    const parsed = JSON.parse(jsonStr);
+                    const parsed = filterExpiredContracts(JSON.parse(jsonStr));
                     if (Array.isArray(parsed) && parsed.length > 0) {
                         contracts = parsed;
                         if (!shareViewState.readOnly) saveContracts();
@@ -2438,6 +2404,16 @@ ARM 158.00</textarea>
             return isNaN(diff) ? 90 : diff;
         }
 
+        function isContractExpired(c) {
+            if (!c || !c.expiryDate) return false;
+            return calcDaysToExpiry(c.expiryDate) < 0;
+        }
+
+        function filterExpiredContracts(list) {
+            if (!Array.isArray(list)) return [];
+            return list.filter(c => !isContractExpired(c));
+        }
+
         // 同步最新報價（優先保留比程式碼基準更新的即時快取價，不再每次重整把即時價覆蓋回舊價！）
         function syncRealMarketQuotesToContracts(list, forceBaseline = false) {
             if (!Array.isArray(list)) return list;
@@ -2468,14 +2444,18 @@ ARM 158.00</textarea>
                 if (raw) {
                     const parsed = JSON.parse(raw);
                     if (Array.isArray(parsed)) {
-                        contracts = syncRealMarketQuotesToContracts(parsed, false);
+                        const active = filterExpiredContracts(parsed);
+                        contracts = syncRealMarketQuotesToContracts(active, false);
+                        if (active.length !== parsed.length && !shareViewState.readOnly) {
+                            saveContracts();
+                        }
                         return;
                     }
                 }
             } catch (e) {
                 console.warn('讀取 localStorage 失敗，使用預設資料', e);
             }
-            contracts = syncRealMarketQuotesToContracts(JSON.parse(JSON.stringify(defaultContractsData)), false);
+            contracts = syncRealMarketQuotesToContracts(filterExpiredContracts(JSON.parse(JSON.stringify(defaultContractsData))), false);
         }
 
         function saveContracts() {
@@ -4149,12 +4129,12 @@ ARM 158.00</textarea>
         }
 
         function resetToDefaultContracts() {
-            contracts = syncRealMarketQuotesToContracts(JSON.parse(JSON.stringify(defaultContractsData)), false);
+            contracts = syncRealMarketQuotesToContracts(filterExpiredContracts(JSON.parse(JSON.stringify(defaultContractsData))), false);
             currentTab = 'matrix';
             activeBrokerFilter = 'ALL';
             saveContracts();
             renderAll();
-            showToast('↺ 已還原預設 13 筆條件單');
+            showToast(`↺ 已還原預設 ${contracts.length} 筆條件單`);
             fetchLatestMarketQuotes(false);
         }
 
@@ -4352,7 +4332,7 @@ ARM 158.00</textarea>
                                 window.pushContractsToCloudIfReady(contracts, CODE_DATA_VERSION);
                             } else if (cloudData?.contractsJson && cloudVer > CODE_DATA_VERSION) {
                                 try {
-                                    const parsed = JSON.parse(cloudData.contractsJson);
+                                    const parsed = filterExpiredContracts(JSON.parse(cloudData.contractsJson));
                                     if (Array.isArray(parsed) && parsed.length > 0) {
                                         contracts = syncRealMarketQuotesToContracts(parsed, false);
                                         localStorage.setItem(STORAGE_KEY, JSON.stringify(contracts));
